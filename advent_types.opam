@@ -1,0 +1,21 @@
+opam-version: "2.0"
+name: "advent_types"
+version: "0.1.0"
+synopsis: "Advent of Types solutions in Rocq"
+description: """
+Rocq formalizations for the @typememetics Advent of Types.
+"""
+depends: [
+  "ocaml" {>= "5.4" & < "5.5~"}
+  "dune" {>= "3.21" & < "3.24"}
+  "rocq-prover" {>= "9.0"}
+  "rocq-core" {>= "9.1" & < "9.2~"}
+  "rocq-stdlib" {>= "9.1" & < "9.2~"}
+  "vsrocq-language-server" {with-dev-setup & >= "2.5"}
+]
+depopts: [
+  "coq-lsp"
+]
+build: [
+  ["dune" "build" "-p" name "-j" jobs]
+]

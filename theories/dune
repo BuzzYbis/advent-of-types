@@ -1,0 +1,4 @@
+(rocq.theory
+ (name AdventTypes)
+ (package advent_types)
+ (theories Stdlib))
